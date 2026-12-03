@@ -22,8 +22,8 @@ Looking to learn more about my professional background?
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Americas.png" width="22" /> Languages I Speak
 
-- Turkish (Fluent)
-- English (C1)
+- Turkish (Native)
+- English (Fluent)
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="22" /> Tech Stack
 
